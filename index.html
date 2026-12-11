@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#24090f">
+<meta name="description" content="Zarenza — handcrafted luxury fashion, zardozi, embroidery and occasion wear from India.">
+<title>ZARENZA | Handcrafted Luxury Fashion</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{wine:"#24090f",wine2:"#3a101b",gold:"#d8ad62",ivory:"#f8f0e2"},fontFamily:{display:["Georgia","serif"]}}}};
+</script>
+<style>
+:root{--wine:#24090f;--gold:#d8ad62;--ivory:#f8f0e2}
+html{scroll-behavior:smooth}body{background:#14070a;color:var(--ivory)}
+.gold{color:var(--gold)}.gold-bg{background:linear-gradient(110deg,#b47c35,#f1d394,#c18b42)}
+.gold-border{border-color:rgba(216,173,98,.4)}
+.serif{font-family:Georgia,serif}
+.hero{background:linear-gradient(90deg,rgba(20,5,9,.96),rgba(36,9,15,.79) 50%,rgba(20,5,9,.28)),url('images/aqua-maroon-embroidered-suit.jpg') center 25%/cover}
+.navlink:hover{color:var(--gold)}.product{transition:.25s}.product:hover{transform:translateY(-5px);box-shadow:0 18px 40px #0008}
+.btn{transition:.2s}.btn:hover{filter:brightness(1.1);transform:translateY(-1px)}
+.field{width:100%;background:#1d0b10;border:1px solid #6f4c35;border-radius:10px;padding:12px;color:#fff;outline:none}
+.field:focus{border-color:var(--gold)}.field::placeholder{color:#b7a7a0}
+.overlay{background:#080306d9;backdrop-filter:blur(6px)}
+@media(max-width:640px){.hero{background-position:57% center}.hero h1{font-size:3rem}}
+</style>
+</head>
+<body class="antialiased">
+<!-- ANNOUNCEMENT BAR -->
+<div class="bg-[#100508] border-b border-[#d8ad62]/30 text-[11px]">
+ <div class="max-w-7xl mx-auto px-4 py-2 flex flex-wrap justify-between gap-2">
+  <span>✉ zarenza.india@gmail.com &nbsp; | &nbsp; ☎ +91 90122 70096</span>
+  <span class="gold">Handcrafted in India · Custom orders welcome</span>
+ </div>
+</div>
+<!-- HEADER -->
+<header class="sticky top-0 z-40 bg-[#1a070c]/95 backdrop-blur border-b border-[#d8ad62]/30">
+ <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-4">
+  <a href="#home" class="flex items-center gap-3">
+   <span class="w-11 h-11 rounded-full border border-gold grid place-items-center serif text-3xl gold">Z</span>
+   <span><b class="serif tracking-[.22em] text-2xl gold">ZARENZA</b><small class="block text-[9px] tracking-[.18em] text-[#e8d7bd]">THE ART OF HANDCRAFTED LUXURY</small></span>
+  </a>
+  <nav class="hidden md:flex items-center gap-7 text-sm">
+   <a class="navlink" href="#home">Home</a><a class="navlink" href="#about">About</a><a class="navlink" href="#services">Services</a><a class="navlink" href="#shop">Shop</a><a class="navlink" href="#lookbook">Lookbook</a><a class="navlink" href="#business-orders">Wholesale</a><a class="navlink" href="#contact">Contact</a>
+  </nav>
+  <div class="flex items-center gap-2">
+   <button id="cartOpen" class="border border-gold/60 rounded-full px-4 py-2 text-xs gold">🛍 Cart (<span id="cartCount">0</span>)</button>
+   <button id="menuToggle" class="md:hidden text-2xl gold px-1" aria-label="Open menu">☰</button>
+  </div>
+ </div>
+ <nav id="mobileNav" class="hidden md:hidden px-5 pb-4 border-t border-gold/20">
+  <div class="grid gap-3 pt-3 text-sm"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#shop">Shop</a><a href="#lookbook">Lookbook</a><a href="#business-orders">Wholesale</a><a href="#contact">Contact</a></div>
+ </nav>
+</header>
+
+<main>
+<!-- HERO -->
+<section id="home" class="hero min-h-[650px] flex items-center">
+ <div class="max-w-7xl mx-auto w-full px-5 py-24">
+  <div class="max-w-2xl">
+   <p class="uppercase tracking-[.28em] text-xs gold mb-5">Zari · Zardozi · Diamond Work · Embroidery</p>
+   <h1 class="serif text-5xl sm:text-6xl lg:text-7xl leading-[1.05]">Elegance in <em class="gold">Every Stitch</em></h1>
+   <p class="mt-6 max-w-xl leading-8 text-[#f8f0e2]/80">Discover statement outfits, intricate handwork and made-to-order fashion. Every detail is shaped by the art of Indian craftsmanship.</p>
+   <div class="flex flex-wrap gap-3 mt-8">
+    <a href="#shop" class="btn gold-bg text-[#26100e] font-bold rounded-full px-7 py-3.5 text-sm">SHOP COLLECTION ↗</a>
+    <a href="#contact" class="btn border border-gold rounded-full px-7 py-3.5 text-sm gold">CUSTOM ENQUIRY</a>
+   </div>
+   <div class="mt-12 flex flex-wrap gap-x-8 gap-y-3 text-xs text-[#f8f0e2]/70"><span>✦ Premium handwork</span><span>✦ Custom designs</span><span>✦ Delhi Work Location · Bareilly Office</span></div>
+  </div>
+ </div>
+</section>
+
+<!-- TRUST STRIP -->
+<section class="border-y border-gold/25 bg-[#210a10]">
+ <div class="max-w-7xl mx-auto px-4 py-5 grid grid-cols-2 md:grid-cols-4 gap-4 text-center text-xs">
+  <div><b class="gold block text-sm serif">Artisan Details</b><span class="text-white/60">Intricate workmanship</span></div>
+  <div><b class="gold block text-sm serif">Made to Order</b><span class="text-white/60">Custom requirements</span></div>
+  <div><b class="gold block text-sm serif">Quality Focus</b><span class="text-white/60">Careful finishing</span></div>
+  <div><b class="gold block text-sm serif">Personal Support</b><span class="text-white/60">Direct WhatsApp contact</span></div>
+ </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="scroll-mt-24 bg-[#f7efe2] text-[#241317] py-20">
+ <div class="max-w-7xl mx-auto px-5 grid md:grid-cols-2 gap-12 items-center">
+  <div class="relative">
+   <img src="images/original-aqua-suit.jpeg" alt="Zarenza original embroidered garment reference" class="w-full h-[430px] object-cover rounded-sm shadow-xl">
+   <span class="absolute bottom-4 left-4 bg-[#24090f]/90 gold px-5 py-3 serif italic">Crafted with passion</span>
+  </div>
+  <div>
+   <p class="uppercase tracking-[.25em] text-xs text-[#93672e]">Our story</p>
+   <h2 class="serif text-4xl sm:text-5xl mt-4 leading-tight">Tradition woven into <em class="text-[#a4773d]">modern elegance.</em></h2>
+   <p class="mt-6 leading-8 text-[#241317]/70">Zarenza celebrates the art of Indian fashion and handcrafted embellishment. Our collection direction brings together detailed embroidery, zari, zardozi, sequins, stones and custom finishing for special occasions.</p>
+   <p class="mt-4 leading-8 text-[#241317]/70">We welcome enquiries from individual customers, boutiques, designers and fashion businesses looking for distinctive garments and handwork.</p>
+   <a href="#contact" class="inline-block mt-7 border-b border-[#93672e] pb-2 text-xs tracking-widest font-bold text-[#805627]">TALK TO OUR TEAM ↗</a>
+  </div>
+ </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="scroll-mt-24 py-20 bg-[#17070b]">
+ <div class="max-w-7xl mx-auto px-5">
+  <div class="text-center mb-12"><p class="uppercase tracking-[.25em] text-xs gold">What we do</p><h2 class="serif text-4xl sm:text-5xl mt-3">Our <em class="gold">Craft Services</em></h2><p class="text-white/55 mt-4">Six ways to bring your design vision to life.</p></div>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+   <article class="border gold-border bg-[#230d13] rounded-xl p-7"><span class="gold text-3xl">✧</span><h3 class="serif text-2xl gold mt-4">Hand Embroidery</h3><p class="text-sm leading-7 text-white/60 mt-3">Detailed threadwork and decorative hand embroidery for premium outfits.</p></article>
+   <article class="border gold-border bg-[#230d13] rounded-xl p-7"><span class="gold text-3xl">♕</span><h3 class="serif text-2xl gold mt-4">Zari & Zardozi</h3><p class="text-sm leading-7 text-white/60 mt-3">Traditional metallic thread artistry for bridal and occasion wear.</p></article>
+   <article class="border gold-border bg-[#230d13] rounded-xl p-7"><span class="gold text-3xl">◇</span><h3 class="serif text-2xl gold mt-4">Stone & Sequin Work</h3><p class="text-sm leading-7 text-white/60 mt-3">Beads, sequins, stones and embellishments for statement designs.</p></article>
+   <article class="border gold-border bg-[#230d13] rounded-xl p-7"><span class="gold text-3xl">✿</span><h3 class="serif text-2xl gold mt-4">Bridal & Lehenga</h3><p class="text-sm leading-7 text-white/60 mt-3">Detailed bridal looks, lehenga work and coordinated occasion outfits.</p></article>
+   <article class="border gold-border bg-[#230d13] rounded-xl p-7"><span class="gold text-3xl">❋</span><h3 class="serif text-2xl gold mt-4">Saree, Suit & Kurti</h3><p class="text-sm leading-7 text-white/60 mt-3">Ethnic fashion and designer detailing across everyday and occasion wear.</p></article>
+   <article class="border gold-border bg-[#230d13] rounded-xl p-7"><span class="gold text-3xl">⌁</span><h3 class="serif text-2xl gold mt-4">Custom Fabric Work</h3><p class="text-sm leading-7 text-white/60 mt-3">Borders, panels, fabric embellishment and made-to-brief designs.</p></article>
+  </div>
+ </div>
+</section>
+
+<!-- SHOP -->
+<section id="shop" class="scroll-mt-24 bg-[#f7efe2] text-[#241317] py-20">
+ <div class="max-w-7xl mx-auto px-5">
+  <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+   <div><p class="uppercase tracking-[.25em] text-xs text-[#93672e]">Shop the edit</p><h2 class="serif text-4xl sm:text-5xl mt-3">Designer <em class="text-[#a4773d]">Collection</em></h2></div>
+   <p class="max-w-lg text-sm leading-6 text-[#241317]/60">AI model previews are for styling inspiration. Please confirm exact fabric, colour, size, availability and final price with us before ordering.</p>
+  </div>
+  <div id="productGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5">
+   <!-- Products rendered by JavaScript -->
+  </div>
+  <p class="text-xs text-[#241317]/55 mt-8">*Reference MRP and ZARENZA display price are shown separately. Display price is set to 4× the reference MRP as instructed. Confirm availability, size, delivery and final payable amount before accepting payment.</p>
+ </div>
+</section>
+
+<!-- AI LOOKBOOK -->
+<section id="lookbook" class="py-20 bg-[#1d080e]">
+ <div class="max-w-7xl mx-auto px-5">
+  <div class="text-center mb-10"><p class="uppercase tracking-[.25em] text-xs gold">Zarenza style inspiration</p><h2 class="serif text-4xl sm:text-5xl mt-3">AI Fashion <em class="gold">Lookbook</em></h2><p class="text-white/55 mt-4 text-sm">Three AI-created editorial styling images. Actual product photos and garment details remain the source of truth.</p></div>
+  <div class="grid md:grid-cols-3 gap-5">
+   <figure class="overflow-hidden rounded-xl border gold-border bg-[#2b0d16]"><img src="images/zarenza-lookbook-1.jpg" alt="AI fashion lookbook: navy and gold embroidered gown" class="w-full h-[440px] object-cover object-top" loading="lazy"><figcaption class="p-3 text-center gold serif">Navy & Gold Heritage</figcaption></figure>
+   <figure class="overflow-hidden rounded-xl border gold-border bg-[#2b0d16]"><img src="images/zarenza-lookbook-2.jpg" alt="AI fashion lookbook: rose embroidered sharara" class="w-full h-[440px] object-cover object-top" loading="lazy"><figcaption class="p-3 text-center gold serif">Rose Zardozi Elegance</figcaption></figure>
+   <figure class="overflow-hidden rounded-xl border gold-border bg-[#2b0d16]"><img src="images/zarenza-lookbook-3.jpg" alt="AI fashion lookbook: champagne embroidered suit" class="w-full h-[440px] object-cover object-top" loading="lazy"><figcaption class="p-3 text-center gold serif">Champagne Couture</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<!-- CTA -->
+<section class="py-16 bg-[#3a101b] text-center px-5">
+ <p class="uppercase tracking-[.25em] text-xs gold">For boutiques · designers · customers</p>
+ <h2 class="serif text-4xl sm:text-5xl mt-4">Have a design in mind?</h2>
+ <p class="text-white/65 mt-4 max-w-xl mx-auto leading-7">Send us your reference photo and requirement. We’ll discuss the design, availability and quote with you.</p>
+ <a href="https://wa.me/919012270096?text=Hello%20Zarenza%2C%20I%20want%20to%20discuss%20a%20custom%20fashion%20order." target="_blank" rel="noopener" class="btn inline-block gold-bg text-[#26100e] font-bold rounded-full px-8 py-3.5 mt-7 text-sm">CHAT ON WHATSAPP ↗</a>
+</section>
+
+<!-- RETAIL + WHOLESALE -->
+<section id="business-orders" class="py-16 bg-[#210a10] border-y border-gold/25">
+ <div class="max-w-7xl mx-auto px-5 grid md:grid-cols-2 gap-6">
+  <article class="rounded-2xl border gold-border bg-[#2b0d16] p-7">
+   <p class="gold uppercase tracking-[.22em] text-xs">For individual shoppers</p>
+   <h2 class="serif text-3xl mt-3">Retail Orders</h2>
+   <p class="text-white/65 text-sm leading-7 mt-3">Choose a design, confirm size, colour, stock and delivery details with our team, then pay the confirmed amount in full or as an agreed advance.</p>
+   <a href="#shop" class="inline-block gold-bg text-[#26100e] rounded-full px-6 py-3 text-xs font-bold mt-5">EXPLORE COLLECTION</a>
+  </article>
+  <article class="rounded-2xl border gold-border bg-[#2b0d16] p-7">
+   <p class="gold uppercase tracking-[.22em] text-xs">For boutiques & businesses</p>
+   <h2 class="serif text-3xl mt-3">Wholesale & Bulk Orders</h2>
+   <p class="text-white/65 text-sm leading-7 mt-3">Share your quantity, garment type, reference designs and delivery city. Wholesale pricing, minimum quantity, production timeline and shipping are confirmed individually.</p>
+   <a href="#contact" class="inline-block border border-gold text-gold rounded-full px-6 py-3 text-xs font-bold mt-5">REQUEST WHOLESALE QUOTE</a>
+  </article>
+ </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="scroll-mt-24 py-20 bg-[#14070a]">
+ <div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-2 gap-12">
+  <div>
+   <p class="uppercase tracking-[.25em] text-xs gold">We’d love to hear from you</p>
+   <h2 class="serif text-4xl sm:text-5xl mt-4">Contact <em class="gold">Zarenza</em></h2>
+   <p class="text-white/60 leading-7 mt-5 max-w-lg">For product enquiries, custom orders, boutique and business collaborations, please get in touch.</p>
+   <div class="mt-9 space-y-6">
+    <div><small class="gold uppercase tracking-widest">Call / WhatsApp</small><a href="https://wa.me/919012270096" class="block text-lg mt-1">+91 90122 70096</a></div>
+    <div><small class="gold uppercase tracking-widest">Email</small><a href="mailto:zarenza.india@gmail.com" class="block text-lg mt-1">zarenza.india@gmail.com</a></div>
+    <div class="grid sm:grid-cols-2 gap-4">
+     <div class="border gold-border rounded-xl p-4 bg-[#210a10]"><small class="gold uppercase tracking-widest">Work / Operations Address</small><p class="text-lg mt-2">Delhi, India</p><p class="text-xs text-white/45 mt-1">Work location</p></div>
+     <div class="border gold-border rounded-xl p-4 bg-[#210a10]"><small class="gold uppercase tracking-widest">Office Address</small><p class="text-lg mt-2">Bareilly, Uttar Pradesh, India</p><p class="text-xs text-white/45 mt-1">Office location</p></div>
+    </div>
+   </div>
+   <div class="mt-9 border gold-border rounded-xl p-5 bg-[#210a10]">
+    <div class="flex items-center gap-3"><span class="text-3xl">🔒</span><div><b class="gold">Razorpay Secure Payment</b><p class="text-xs text-white/55 mt-1">Pay using the official Zarenza payment page.</p></div></div>
+    <a href="https://razorpay.me/@ZARENZA" target="_blank" rel="noopener" class="btn block text-center gold-bg text-[#26100e] font-bold rounded-lg px-5 py-3 mt-5">PAY ONLINE WITH RAZORPAY ↗</a>
+    <p class="text-[11px] text-white/45 mt-3">Before paying, confirm your final order amount with Zarenza. This profile link may not automatically carry the cart total.</p>
+   </div>
+  </div>
+  <form id="enquiryForm" class="border gold-border rounded-2xl bg-[#1e0a10] p-6 sm:p-8">
+   <h3 class="serif text-3xl gold">Send an Enquiry</h3><p class="text-xs text-white/50 mt-2">Choose Retail or Wholesale and your preferred payment plan. This form opens WhatsApp; it does not store submissions in a database.</p>
+   <div class="grid sm:grid-cols-2 gap-4 mt-7">
+    <label class="text-xs text-white/75">Your name<input id="custName" class="field mt-2" placeholder="Full name" required></label>
+    <label class="text-xs text-white/75">Mobile number<input id="custPhone" class="field mt-2" type="tel" placeholder="Mobile number" required></label>
+    <label class="text-xs text-white/75 sm:col-span-2">Email<input id="custEmail" class="field mt-2" type="email" placeholder="Email (optional)"></label>
+    <label class="text-xs text-white/75">Order type<select id="orderType" class="field mt-2"><option value="Retail">Retail (individual order)</option><option value="Wholesale / Bulk">Wholesale / Bulk (business order)</option></select></label>
+    <label class="text-xs text-white/75">Payment preference<select id="paymentPlan" class="field mt-2"><option value="Full payment">Full payment after final quote</option><option value="Advance payment">Advance now, balance later (if agreed)</option><option value="Discuss both options">Discuss full and advance options</option></select></label>
+    <label class="text-xs text-white/75">Approx. quantity<input id="orderQty" class="field mt-2" type="number" min="1" placeholder="e.g. 1 or 25"></label>
+    <label class="text-xs text-white/75">Delivery city / PIN<input id="deliveryArea" class="field mt-2" placeholder="City and PIN code"></label>
+    <label class="text-xs text-white/75 sm:col-span-2">Interested in<select id="custService" class="field mt-2"><option>Product enquiry</option><option>Hand embroidery</option><option>Zari & Zardozi</option><option>Bridal / Lehenga</option><option>Bulk / Boutique order</option><option>Custom design</option></select></label>
+    <label class="text-xs text-white/75 sm:col-span-2">Message<textarea id="custMessage" class="field mt-2" rows="4" placeholder="Product name, sizes, colours, design reference, quantity or other requirements..." required></textarea></label>
+   </div>
+   <button class="btn gold-bg text-[#26100e] font-bold rounded-lg w-full py-4 mt-5 text-sm">SEND ENQUIRY ON WHATSAPP ↗</button>
+   <p id="formStatus" class="text-xs text-white/45 text-center mt-3" aria-live="polite"></p>
+  </form>
+ </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="border-t border-gold/25 bg-[#0c0407]">
+ <div class="max-w-7xl mx-auto px-5 py-8 flex flex-col sm:flex-row gap-5 items-center justify-between text-center">
+  <div><b class="serif text-2xl tracking-[.2em] gold">ZARENZA</b><small class="block text-[9px] tracking-[.2em] text-white/45">THE ART OF HANDCRAFTED LUXURY</small></div>
+  <p class="text-xs text-white/40">© <span id="year"></span> Zarenza. All rights reserved.</p>
+  <div class="flex gap-4 items-center"><button id="adminOpen" class="text-xs gold underline">ADMIN: MANAGE PRODUCTS</button><a href="#home" class="text-xs gold tracking-widest">BACK TO TOP ↑</a></div>
+ </div>
+</footer>
+
+
+<!-- PRODUCT ADMIN (browser-local demo; backend required for shared live updates) -->
+<div id="adminLayer" class="hidden fixed inset-0 z-[60] overlay p-3 sm:p-6 overflow-y-auto">
+ <section class="relative mx-auto my-5 max-w-3xl rounded-2xl border border-[#d8ad62]/60 bg-[#1a080d] p-5 sm:p-7 shadow-2xl">
+  <div class="flex items-center justify-between gap-3"><div><p class="gold uppercase tracking-widest text-xs">ZARENZA CONTROL</p><h2 class="serif text-3xl gold mt-1">Product Manager</h2></div><button id="adminClose" class="text-3xl gold" aria-label="Close">×</button></div>
+  <p class="text-xs text-white/60 leading-6 mt-3">Add future products or change names and prices. Future uploads default to 4×; the ten supplied products below keep their exact provided prices. Important: this starter admin saves in this browser only. For changes to appear for every customer on the live website, a secure shared database/backend must be connected.</p>
+  <form id="adminForm" class="grid sm:grid-cols-2 gap-3 mt-6">
+   <input id="adminName" class="field" placeholder="Product name" required>
+   <input id="adminCategory" class="field" placeholder="Category" value="Designer Collection" required>
+   <input id="adminMrp" class="field" type="number" min="1" step="1" placeholder="Reference MRP (₹)" required>
+   <input id="adminPhoto" class="field" type="file" accept="image/*" required>
+   <textarea id="adminDesc" class="field sm:col-span-2" rows="2" placeholder="Product description"></textarea>
+   <button class="gold-bg text-[#26100e] font-bold rounded-lg py-3 sm:col-span-2">SAVE NEW PRODUCT (DEFAULT PRICE ×4)</button>
+  </form>
+  <div class="flex flex-wrap gap-3 mt-5"><button id="exportCatalog" class="border border-gold text-gold rounded-lg px-4 py-2 text-xs">EXPORT CATALOG BACKUP</button><label class="border border-gold text-gold rounded-lg px-4 py-2 text-xs cursor-pointer">IMPORT CATALOG<input id="importCatalog" type="file" accept="application/json" class="hidden"></label></div>
+  <p id="adminStatus" class="text-xs text-white/60 mt-3" aria-live="polite"></p><div id="adminList" class="mt-5 space-y-2"></div>
+ </section>
+</div>
+
+<!-- CART DRAWER -->
+<div id="cartLayer" class="hidden fixed inset-0 z-50 overlay">
+ <div class="absolute inset-0" id="cartBackdrop"></div>
+ <aside class="absolute right-0 top-0 h-full w-full max-w-md bg-[#1a080d] border-l border-gold/30 p-5 sm:p-7 overflow-y-auto">
+  <div class="flex justify-between items-center"><h3 class="serif text-3xl gold">Your Cart</h3><button id="cartClose" class="text-2xl gold" aria-label="Close cart">×</button></div>
+  <div id="cartItems" class="mt-7 space-y-4"></div>
+  <div class="border-t border-gold/30 mt-7 pt-5">
+   <div class="flex justify-between text-lg"><b>Estimated total</b><b class="gold" id="cartTotal">₹0</b></div>
+   <p class="text-[11px] text-white/45 mt-2">Retail total is only an estimate. Wholesale prices are quote-based. Confirm stock, final amount, shipping and taxes with Zarenza before paying.</p>
+   <label class="block text-xs text-white/75 mt-5">Order type<select id="cartOrderType" class="field mt-2"><option value="Retail">Retail order</option><option value="Wholesale / Bulk">Wholesale / Bulk order — request quote</option></select></label>
+   <label class="block text-xs text-white/75 mt-4">Payment plan<select id="cartPaymentPlan" class="field mt-2"><option value="Full payment">Full payment after final confirmation</option><option value="Advance payment">Advance payment, balance later (if agreed)</option><option value="Discuss both options">Discuss both options with Zarenza</option></select></label>
+   <button id="checkoutWhatsApp" class="btn w-full gold-bg text-[#26100e] font-bold rounded-lg py-3 mt-5">SEND ORDER / QUOTE REQUEST ON WHATSAPP</button>
+   <a href="https://razorpay.me/@ZARENZA" target="_blank" rel="noopener" class="block text-center border border-gold rounded-lg py-3 mt-3 gold text-sm">PAY CONFIRMED AMOUNT VIA RAZORPAY ↗</a>
+   <p class="text-[10px] text-white/45 mt-2">Only pay after you receive the confirmed amount and payment instructions. The payment profile link does not automatically calculate cart total or advance amount.</p>
+  </div>
+ </aside>
+</div>
+
+<a href="https://wa.me/919012270096" target="_blank" rel="noopener" class="fixed bottom-5 right-5 z-30 rounded-full w-14 h-14 grid place-items-center bg-[#168b55] text-white text-2xl shadow-xl" aria-label="WhatsApp">✆</a>
+
+<script>
+// ZARENZA PRODUCT CATALOG. Website price = reference MRP × 4.
+const starterProducts = [
+ // Existing website products: only these older products have their selling price multiplied by 4.
+ {id:101,name:"Pink Sequin Party Dress",category:"Partywear",mrp:4999,price:19996,multiplied:true,image:"images/pink-sequin-mini.jpg",original:"images/original-pink-dress.jpeg",desc:"Pink sequin party dress with embellished detailing."},
+ {id:102,name:"Pastel Embroidered Gown",category:"Designer Gown",mrp:8999,price:35996,multiplied:true,image:"images/pastel-embroidered-gown.jpg",original:"images/original-pastel-gown.jpeg",desc:"Pastel multicolour embellished fitted gown."},
+ {id:103,name:"Aqua & Maroon Embroidered Suit",category:"Ethnic Wear",mrp:6499,price:25996,multiplied:true,image:"images/aqua-maroon-embroidered-suit.jpg",original:"images/original-aqua-suit.jpeg",desc:"Aqua, yellow and maroon embroidered statement outfit."},
+ {id:104,name:"Floral Beaded Outfit",category:"Custom Occasionwear",mrp:7499,price:29996,multiplied:true,image:"images/yellow-floral-embroidered-outfit.jpg",original:"images/original-floral-fabric.jpeg",desc:"Lemon and blush floral embroidery with bead detailing."},
+ {id:105,name:"Navy Blue Embroidered Lehenga",category:"Bridal & Occasion",mrp:14999,price:59996,multiplied:true,image:"images/navy-embroidered-lehenga.jpg",original:"images/original-navy-lehenga.jpeg",desc:"Navy ensemble with ornate silver-toned embroidery."},
+ // New products supplied by the owner: display the exact supplied MRP; do NOT multiply these prices.
+ {id:1,name:"Sea Coral Embellished Dress",category:"Designer Occasionwear",mrp:82799,price:82799,multiplied:false,image:"images/product-1-aqua.jpeg",original:"images/product-1-aqua.jpeg",desc:"Aqua embellished dress with vivid coral-inspired handwork."},
+ {id:2,name:"Zariya Pink Designer Ensemble (No. 2 / 22)",category:"Luxury Ethnic Wear",mrp:76499,price:76499,multiplied:false,image:"images/product-2-pink.webp",original:"images/product-2-pink.webp",desc:"Rose-toned handcrafted ensemble with a flowing dupatta. Product 2 and 22 are the same design."},
+ {id:3,name:"Royal Bloom Navy Embroidered Dress",category:"Hand Embroidery",mrp:132550,price:132550,multiplied:false,image:"images/product-3-navy.jpeg",original:"images/product-3-navy.jpeg",desc:"Navy long dress with gold floral motifs and red-gold waist detailing."},
+ {id:4,name:"Rose Gold Zardozi Suit",category:"Designer Suit",mrp:57000,price:57000,multiplied:false,image:"images/product-4-pink-suit.jpeg",original:"images/product-4-pink-suit.jpeg",desc:"Rose pink suit with ornate traditional gold embroidery."},
+ {id:5,name:"Royal Beige Embroidered Suit",category:"Luxury Ethnic Wear",mrp:72000,price:72000,multiplied:false,image:"images/product-5-beige-suit.jpeg",original:"images/product-5-beige-suit.jpeg",desc:"Warm beige ensemble with delicate all-over embellishment."},
+ {id:6,name:"Royal Purple Occasion Suit",category:"Premium Occasionwear",mrp:87000,price:87000,multiplied:false,image:"images/product-6-purple-suit.jpeg",original:"images/product-6-purple-suit.jpeg",desc:"Purple and gold embroidered outfit with matching dupatta."},
+ {id:7,name:"Blue & Maroon Sequin Statement Outfit",category:"Handcrafted Couture",mrp:245499,price:245499,multiplied:false,image:"images/product-7-blue-embroidered.jpeg",original:"images/product-7-blue-embroidered.jpeg",desc:"Aqua-blue and maroon sequined garment with bold white and gold embroidery."},
+ {id:8,name:"Blue Floral Embellished Bodysuit",category:"Designer Statementwear",mrp:132699,price:132699,multiplied:false,image:"images/product-8-floral-blue.webp",original:"images/product-8-floral-blue.webp",desc:"Cobalt blue embellished piece with multicolour floral detailing."},
+ {id:9,name:"Red Bridal Lehenga",category:"Bridal Collection",mrp:78000,price:78000,multiplied:false,image:"images/product-9-red-lehenga.jpeg",original:"images/product-9-red-lehenga.jpeg",desc:"Rich red lehenga with dense gold and silver traditional border work."},
+ {id:10,name:"Red Zari Work Designer Panel",category:"Zari & Zardozi",mrp:76000,price:76000,multiplied:false,image:"images/product-10-red-work.jpeg",original:"images/product-10-red-work.jpeg",desc:"Red fabric with ornate gold zari motifs and embellished border."}
+];
+let products = loadCatalog();
+function loadCatalog(){try{const saved=JSON.parse(localStorage.getItem("zarenzaProductsV2")||"null");return Array.isArray(saved)&&saved.length?saved:starterProducts.slice();}catch(e){return starterProducts.slice();}}
+function saveCatalog(){localStorage.setItem("zarenzaProductsV2",JSON.stringify(products));}
+let cart=[];
+const money=n=>"₹"+Number(n).toLocaleString("en-IN");
+const grid=document.getElementById("productGrid");
+function renderProducts(){
+ grid.innerHTML=products.map(p=>`
+ <article class="product bg-white border border-[#d7c29d] rounded-xl overflow-hidden flex flex-col">
+  <div class="relative"><img src="${p.image}" alt="${p.name}" class="w-full h-[340px] object-cover object-top" loading="lazy">
+   <span class="absolute top-3 left-3 bg-[#24090f]/90 text-[#f1d394] text-[10px] tracking-wider px-3 py-1 rounded-full">ZARENZA COLLECTION</span>
+  </div>
+  <div class="p-4 flex flex-col flex-1">
+   <p class="text-[10px] uppercase tracking-widest text-[#93672e]">${p.category||"Designer Collection"}</p>
+   <h3 class="serif text-xl mt-1">${p.name}</h3>
+   <p class="text-xs text-black/55 mt-2 leading-5">${p.desc||"Handcrafted designer piece. Contact us to confirm details."}</p>
+   <div class="mt-auto pt-4">${p.multiplied?`<p class="text-[11px] text-black/50">Original MRP: <span class="line-through">${money(p.mrp)}</span></p><p class="text-[10px] text-[#93672e]">Website price (4×)</p>`:`<p class="text-[11px] text-black/50">MRP / Price (as provided)</p>`}<div class="flex items-center justify-between gap-2 mt-1"><b class="text-lg text-[#7c4d1c]">${money(p.price)}</b><button onclick="addToCart(${p.id})" class="rounded-full bg-[#2b0b13] text-[#f1d394] text-xs px-4 py-2">ADD +</button></div></div>
+   <button onclick="showOriginal(${p.id})" class="text-[11px] text-[#8b642f] underline text-left mt-3">View original product photo</button>
+   ${p.preview?`<button onclick="showPreview(${p.id})" class="text-[11px] text-[#8b642f] underline text-left mt-2">View AI styling preview</button>`:""}
+  </div>
+ </article>`).join("");
+}
+renderProducts();
+function showPreview(id){const p=products.find(x=>x.id===id);if(!p||!p.preview)return;const w=window.open("","_blank");w.document.write(`<title>${p.name} — AI styling preview</title><body style="margin:0;background:#14070a;color:#f8f0e2;font-family:Arial;text-align:center"><h2>${p.name} — AI styling preview</h2><p>AI-generated styling reference; actual garment details may vary.</p><img src="${p.preview}" style="max-width:95vw;max-height:85vh;object-fit:contain"></body>`);}
+const adminLayer=document.getElementById("adminLayer");
+document.getElementById("adminOpen").onclick=()=>{adminLayer.classList.remove("hidden");renderAdminList();};
+document.getElementById("adminClose").onclick=()=>adminLayer.classList.add("hidden");
+function renderAdminList(){document.getElementById("adminList").innerHTML=products.map(p=>`<div class="flex flex-wrap items-center justify-between gap-2 border border-gold/20 rounded-lg p-3"><div class="text-xs"><b>${p.name}</b><p class="text-white/50 mt-1">MRP ${money(p.mrp||p.price/4)} · Website ${money(p.price)}</p></div><button onclick="deleteProduct(${p.id})" class="text-xs text-red-300 underline">Delete</button></div>`).join("");}
+function deleteProduct(id){if(!confirm("Delete this product from this browser catalog?"))return;products=products.filter(p=>p.id!==id);saveCatalog();renderProducts();renderAdminList();}
+document.getElementById("adminForm").addEventListener("submit",e=>{e.preventDefault();const file=document.getElementById("adminPhoto").files[0];if(!file)return;const reader=new FileReader();reader.onload=()=>{const mrp=Number(document.getElementById("adminMrp").value);const p={id:Date.now(),name:document.getElementById("adminName").value.trim(),category:document.getElementById("adminCategory").value.trim(),mrp,price:mrp*4,multiplied:true,image:reader.result,original:reader.result,desc:document.getElementById("adminDesc").value.trim()};products.push(p);saveCatalog();renderProducts();renderAdminList();e.target.reset();document.getElementById("adminCategory").value="Designer Collection";document.getElementById("adminStatus").textContent="Product added in this browser. Export catalog backup and redeploy to publish it for all visitors.";};reader.readAsDataURL(file);});
+document.getElementById("exportCatalog").onclick=()=>{const blob=new Blob([JSON.stringify(products,null,2)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="zarenza-catalog-backup.json";a.click();URL.revokeObjectURL(a.href);};
+document.getElementById("importCatalog").addEventListener("change",e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const data=JSON.parse(r.result);if(!Array.isArray(data))throw Error();products=data.map(p=>({...p,mrp:Number(p.mrp||p.price),price:Number(p.price),multiplied:Boolean(p.multiplied)}));saveCatalog();renderProducts();renderAdminList();document.getElementById("adminStatus").textContent="Catalog imported successfully in this browser.";}catch(err){document.getElementById("adminStatus").textContent="Could not import this catalog file.";}};r.readAsText(f);});
+
+function addToCart(id){const item=cart.find(x=>x.id===id);item?item.qty++:cart.push({id,qty:1});renderCart();openCart();}
+function renderCart(){
+ document.getElementById("cartCount").textContent=cart.reduce((s,x)=>s+x.qty,0);
+ document.getElementById("cartItems").innerHTML=cart.length?cart.map(x=>{const p=products.find(y=>y.id===x.id);return `<div class="flex gap-3 border-b border-white/10 pb-4"><img src="${p.image}" class="w-20 h-24 object-cover rounded"><div class="flex-1"><b class="text-sm">${p.name}</b><p class="gold mt-1">${money(p.price)}</p><div class="flex items-center gap-3 mt-2"><button onclick="changeQty(${p.id},-1)" class="border border-gold/50 w-7 h-7 rounded">−</button><span>${x.qty}</span><button onclick="changeQty(${p.id},1)" class="border border-gold/50 w-7 h-7 rounded">+</button></div></div></div>`}).join(""):'<p class="text-white/50 text-sm">Your cart is empty. Add a design from the collection.</p>';
+ document.getElementById("cartTotal").textContent=money(cart.reduce((s,x)=>s+products.find(p=>p.id===x.id).price*x.qty,0));
+}
+function changeQty(id,n){const x=cart.find(a=>a.id===id);if(!x)return;x.qty+=n;if(x.qty<=0)cart=cart.filter(a=>a.id!==id);renderCart();}
+function openCart(){document.getElementById("cartLayer").classList.remove("hidden");}
+function closeCart(){document.getElementById("cartLayer").classList.add("hidden");}
+document.getElementById("cartOpen").onclick=openCart;document.getElementById("cartClose").onclick=closeCart;document.getElementById("cartBackdrop").onclick=closeCart;
+function showOriginal(id){const p=products.find(x=>x.id===id);const w=window.open("","_blank");w.document.write(`<title>${p.name} — Original photo</title><body style="margin:0;background:#14070a;color:#f8f0e2;font-family:Arial;text-align:center"><h2>${p.name} — Original Product Photo</h2><img src="${p.original}" style="max-width:95vw;max-height:85vh;object-fit:contain"></body>`);}
+function requestWholesale(id){
+ const p=products.find(x=>x.id===id);
+ document.getElementById("cartOrderType").value="Wholesale / Bulk";
+ addToCart(id);
+ const msg=`Hello Zarenza, please share a wholesale / bulk quote for: ${p.name}. Please confirm MOQ, per-piece price, production time, shipping and payment terms.`;
+ window.open("https://wa.me/919012270096?text="+encodeURIComponent(msg),"_blank");
+}
+document.getElementById("checkoutWhatsApp").onclick=()=>{
+ if(!cart.length){alert("Your cart is empty.");return;}
+ const orderType=document.getElementById("cartOrderType").value;
+ const paymentPlan=document.getElementById("cartPaymentPlan").value;
+ const lines=cart.map(x=>{const p=products.find(y=>y.id===x.id);return `${p.name} x ${x.qty} — ${money(p.price*x.qty)}`});
+ const total=cart.reduce((s,x)=>s+products.find(p=>p.id===x.id).price*x.qty,0);
+ const totalText=orderType==="Retail"?`Indicative cart estimate: ${money(total)}`:"Wholesale total: Please provide a quotation (not calculated online).";
+ const msg=`Hello Zarenza, I want to enquire about an order.\nOrder type: ${orderType}\n${lines.join("\n")}\n${totalText}\nPayment preference: ${paymentPlan}\nPlease confirm availability, final price, MOQ (if wholesale), delivery charges, taxes, timeline and payment instructions. I will pay only after confirmation.`;
+ window.open("https://wa.me/919012270096?text="+encodeURIComponent(msg),"_blank");
+};
+document.getElementById("enquiryForm").addEventListener("submit",e=>{
+ e.preventDefault();
+ const data={name:document.getElementById("custName").value.trim(),phone:document.getElementById("custPhone").value.trim(),email:document.getElementById("custEmail").value.trim(),service:document.getElementById("custService").value,orderType:document.getElementById("orderType").value,paymentPlan:document.getElementById("paymentPlan").value,quantity:document.getElementById("orderQty").value||"Not specified",delivery:document.getElementById("deliveryArea").value.trim()||"Not specified",message:document.getElementById("custMessage").value.trim()};
+ const msg=`Hello Zarenza,\nName: ${data.name}\nMobile: ${data.phone}\nEmail: ${data.email||"Not provided"}\nOrder type: ${data.orderType}\nPayment preference: ${data.paymentPlan}\nApprox. quantity: ${data.quantity}\nDelivery city/PIN: ${data.delivery}\nEnquiry: ${data.service}\nMessage: ${data.message}`;
+ window.open("https://wa.me/919012270096?text="+encodeURIComponent(msg),"_blank");
+ document.getElementById("formStatus").textContent="WhatsApp opened. Please press Send to submit your enquiry.";
+});
+document.getElementById("menuToggle").onclick=()=>document.getElementById("mobileNav").classList.toggle("hidden");
+document.querySelectorAll("#mobileNav a").forEach(a=>a.onclick=()=>document.getElementById("mobileNav").classList.add("hidden"));
+document.getElementById("year").textContent=new Date().getFullYear();
+renderCart();
+</script>
+</body></html>
